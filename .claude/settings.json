@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/user/**)",
+      "Bash(grep \"\\\\.pt$\")",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python -c \"from isaaclab_tasks.utils import get_checkpoint_path; import inspect; print\\(inspect.getsource\\(get_checkpoint_path\\)\\)\")",
+      "Bash(grep -E \"model_.*\\\\.pt$\")",
+      "Bash(sort -t_ -k2 -n)"
+    ]
+  }
+}
